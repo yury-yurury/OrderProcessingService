@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderProcessingService", "OrderProcessingService\OrderProcessingService.csproj", "{1C301745-0BBB-48F4-8636-9F9D443FDFCD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderProcessingService.Domain", "OrderProcessingService.Domain\OrderProcessingService.Domain.csproj", "{4305DF84-16FB-416C-8771-E435DF42CA04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderProcessingService.Contracts", "OrderProcessingService.Contracts\OrderProcessingService.Contracts.csproj", "{4B2FA1C2-5981-45C0-85CE-17EDCFCF0541}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderProcessingService.MessageBus", "OrderProcessingService.MessageBus\OrderProcessingService.MessageBus.csproj", "{DB68B61B-737A-44AA-B009-66ED0AB77265}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderProcessingService.Business", "OrderProcessingService.Business\OrderProcessingService.Business.csproj", "{F01C67BF-683B-44C9-878F-2B698F6A1464}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C301745-0BBB-48F4-8636-9F9D443FDFCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C301745-0BBB-48F4-8636-9F9D443FDFCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C301745-0BBB-48F4-8636-9F9D443FDFCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C301745-0BBB-48F4-8636-9F9D443FDFCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4305DF84-16FB-416C-8771-E435DF42CA04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4305DF84-16FB-416C-8771-E435DF42CA04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4305DF84-16FB-416C-8771-E435DF42CA04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4305DF84-16FB-416C-8771-E435DF42CA04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B2FA1C2-5981-45C0-85CE-17EDCFCF0541}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B2FA1C2-5981-45C0-85CE-17EDCFCF0541}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B2FA1C2-5981-45C0-85CE-17EDCFCF0541}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B2FA1C2-5981-45C0-85CE-17EDCFCF0541}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB68B61B-737A-44AA-B009-66ED0AB77265}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB68B61B-737A-44AA-B009-66ED0AB77265}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB68B61B-737A-44AA-B009-66ED0AB77265}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB68B61B-737A-44AA-B009-66ED0AB77265}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F01C67BF-683B-44C9-878F-2B698F6A1464}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F01C67BF-683B-44C9-878F-2B698F6A1464}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F01C67BF-683B-44C9-878F-2B698F6A1464}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F01C67BF-683B-44C9-878F-2B698F6A1464}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {31FCE47A-6D38-46C6-AF71-F3B2EE16E51B}
+	EndGlobalSection
+EndGlobal
